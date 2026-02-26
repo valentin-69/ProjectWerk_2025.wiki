@@ -1,0 +1,1 @@
+De feedback is goed. Testers waren blij met web app, maar er is nog niet veel dingen om te breken. Maar de probleem is dat de project heeft beetje door het stilstand gekomen door het gebrek aan geld en ik met mijne assistenten moeten van de directeur geld aanvragen.
